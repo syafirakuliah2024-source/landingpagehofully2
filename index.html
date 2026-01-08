@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hofully Roleplay | Your New Life Starts Here</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #0a0a0a; color: white; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hero-gradient { background: radial-gradient(circle at center, #1e40af 0%, #0a0a0a 100%); }
+        .btn-primary { background: linear-gradient(90deg, #3b82f6, #2563eb); transition: 0.3s; }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 p-6">
+        <div class="container mx-auto flex justify-between items-center glass rounded-2xl px-8 py-4">
+            <div class="text-2xl font-800 tracking-tighter uppercase italic">
+                <span class="text-blue-500">Hofully</span> RP
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-blue-400">Home</a>
+                <a href="#features" class="hover:text-blue-400">Features</a>
+                <a href="#tutorial" class="hover:text-blue-400">Guide</a>
+                <a href="https://discord.gg/yourlink" class="text-blue-400">Discord</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="h-screen flex items-center justify-center text-center hero-gradient px-4">
+        <div>
+            <h1 class="text-6xl md:text-8xl font-800 mb-6 tracking-tight">BE SOMEONE <br><span class="text-blue-500 italic">ELSE.</span></h1>
+            <p class="max-w-2xl mx-auto text-gray-400 text-lg md:text-xl mb-10">
+                Masuki dunia di mana setiap keputusanmu membentuk masa depan. Hofully Roleplay menawarkan pengalaman GTA SA-MP paling imersif dengan fitur revolusioner.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#" class="btn-primary px-10 py-4 rounded-full font-bold text-lg">MAIN SEKARANG</a>
+                <a href="#" class="glass px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10">JOIN DISCORD</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16">Mengapa <span class="text-blue-500">Hofully?</span></h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-3xl hover:border-blue-500/50 transition">
+                <i class="fas fa-bolt text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Performa Maksimal</h3>
+                <p class="text-gray-400">Script yang dioptimasi untuk memastikan kamu bermain tanpa lag, bahkan di PC kentang sekalipun.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl hover:border-blue-500/50 transition">
+                <i class="fas fa-users text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Komunitas Solid</h3>
+                <p class="text-gray-400">Staff yang aktif dan komunitas yang menjunjung tinggi nilai roleplay yang berkualitas.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl hover:border-blue-500/50 transition">
+                <i class="fas fa-car text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Sistem Ekonomi</h3>
+                <p class="text-gray-400">Sistem pekerjaan, bisnis, dan pasar gelap yang dinamis dan seimbang.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-white/10 text-center">
+        <p class="text-gray-500 uppercase tracking-widest text-sm">&copy; 2026 Hofully Roleplay - All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
